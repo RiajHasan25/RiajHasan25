@@ -115,7 +115,35 @@
 
 ## 📊 GitHub Analytics
 
+<!-- GitHub Statistics -->
 <p align="center">
+  <img
+    src="./github-metrics.svg"
+    width="100%"
+    alt="GitHub Statistics"
+  />
+</p>
+
+<!-- Most Used Programming Languages -->
+<p align="center">
+  <img
+    src="./github-languages.svg"
+    width="100%"
+    alt="Most Used Programming Languages"
+  />
+</p>
+
+<!-- Contribution Calendar and Streak -->
+<p align="center">
+  <img
+    src="./github-streak.svg"
+    width="100%"
+    alt="GitHub Contribution Calendar and Streak"
+  />
+</p>
+
+
+<!-- <p align="center">
   <img
     width="49%"
     height="180"
@@ -136,7 +164,7 @@
     src="https://streak-stats.demolab.com?user=RiajHasan25&theme=default&hide_border=true"
     alt="GitHub Contribution Streak"
   />
-</p>
+</p> -->
 
 ---
 
