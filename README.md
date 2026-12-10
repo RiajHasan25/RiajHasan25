@@ -116,31 +116,16 @@
 ## 📊 GitHub Analytics
 
 <!-- GitHub Statistics -->
+
+<!-- GitHub Analytics -->
 <p align="center">
   <img
     src="./github-metrics.svg"
-    width="100%"
-    alt="GitHub Statistics"
+    width="90%"
+    alt="GitHub Profile Analytics"
   />
 </p>
 
-<!-- Most Used Programming Languages -->
-<p align="center">
-  <img
-    src="./github-languages.svg"
-    width="100%"
-    alt="Most Used Programming Languages"
-  />
-</p>
-
-<!-- Contribution Calendar and Streak -->
-<p align="center">
-  <img
-    src="./github-streak.svg"
-    width="100%"
-    alt="GitHub Contribution Calendar and Streak"
-  />
-</p>
 
 
 <!-- <p align="center">
