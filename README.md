@@ -57,8 +57,7 @@
 
 ---
 
-## 🚀 About Me
-
+## 🎯 What I'm Currently Focused On
 <img align="right" width="280" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Developer coding animation"/>
 
 - 🔭 Currently working on **Web Development**
@@ -78,28 +77,28 @@
 
 ## 🛠️ Languages & Technologies
 
-**Languages**
+### Programming Languages
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,js,python" alt="C++, JavaScript and Python" />
+  <img src="https://skillicons.dev/icons?i=cpp,js,python" height="45" alt="C++, JavaScript, Python"/>
 </p>
 
-**Frontend Development**
+### Frontend Development
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,react,tailwind,vite" alt="HTML, CSS, React, Tailwind CSS and Vite" />
+  <img src="https://skillicons.dev/icons?i=html,css,react,tailwind,vite" height="45" alt="HTML, CSS, React, Tailwind CSS, Vite"/>
 </p>
 
-**Backend Development & Databases**
+### Backend Development & Databases
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql" alt="Node.js, Express, MongoDB and MySQL" />
+  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql" height="45" alt="Node.js, Express, MongoDB, MySQL"/>
 </p>
 
-**Tools & Development Environment**
+### Tools & Development Environment
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,linux,docker" alt="Git, GitHub, VS Code, Postman, Linux and Docker" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,linux,docker" height="45" alt="Git, GitHub, VS Code, Postman, Linux, Docker"/>
 </p>
 
 ---
@@ -107,7 +106,11 @@
 ## 🏆 Achievements
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=RiajHasan25&theme=flat&no-frame=true&margin-w=8&column=4" alt="GitHub Profile Trophies"/>
+  <img
+    src="./github-trophy.svg"
+    width="85%"
+    alt="GitHub Achievements"
+  />
 </p>
 
 ---
@@ -174,7 +177,7 @@
 </p>
 
 <h3 align="center">
-  ⭐ "Keep building. Keep improving. Keep learning."
+ "Keep building. Keep improving. Keep learning."
 </h3>
 
 <p align="center">
@@ -182,5 +185,5 @@
 </p>
 
 <p align="center">
-  <b>Made with ❤️ by Riaj Hasan Pranto</b>
+  <b>✨ Designed & Maintained by Riaj Hasan Pranto ✨</b>
 </p>
