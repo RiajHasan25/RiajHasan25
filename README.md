@@ -115,41 +115,29 @@
 
 ## 📊 GitHub Analytics
 
-<!-- GitHub Statistics -->
-
-<!-- GitHub Analytics -->
+<!-- GitHub Statistics & Top Languages -->
 <p align="center">
   <img
+    width="44%"
     src="./github-metrics.svg"
-    width="90%"
-    alt="GitHub Profile Analytics"
-  />
-</p>
-
-
-
-<!-- <p align="center">
-  <img
-    width="49%"
-    height="180"
-    src="https://github-stats-extended.vercel.app/api?username=RiajHasan25&show_icons=true&theme=default&hide_border=true&include_all_commits=true"
     alt="GitHub Statistics"
   />
   <img
-    width="49%"
-    height="180"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=RiajHasan25&layout=compact&theme=default&hide_border=true"
+    width="44%"
+    src="./github-languages.svg"
     alt="Most Used Languages"
   />
 </p>
 
+<!-- Contribution Calendar & Streak -->
 <p align="center">
   <img
-    width="65%"
-    src="https://streak-stats.demolab.com?user=RiajHasan25&theme=default&hide_border=true"
+    width="56%"
+    src="./github-streak.svg"
     alt="GitHub Contribution Streak"
   />
-</p> -->
+</p>
+
 
 ---
 
