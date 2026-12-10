@@ -1,0 +1,43 @@
+
+name: Update GitHub Profile Trophy
+
+on:
+  # Update daily at 06:35 AM Bangladesh time
+  schedule:
+    - cron: "35 0 * * *"
+
+  # Allow manual updates
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-trophy:
+    runs-on: ubuntu-latest
+
+    steps:
+      # Checkout profile repository
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      # Generate trophy SVG locally through GitHub Actions
+      - name: Generate GitHub Trophy
+        uses: soulteary/github-profile-trophy-action@v1
+        with:
+          options: 'username=RiajHasan25&theme=flat&no-frame=true&no-bg=true&margin-w=12&margin-h=8&row=1&column=6'
+          path: github-trophy.svg
+          token: ${{ secrets.PROFILE_STATS_TOKEN }}
+
+      # Commit updated trophy SVG
+      - name: Commit Trophy
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add github-trophy.svg
+
+          git diff --cached --quiet || (
+            git commit -m "chore: update GitHub profile trophy"
+            git push
+          )
